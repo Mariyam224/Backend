@@ -1,0 +1,47 @@
+## 📁 Project Description
+
+**Node.js File Organizer** is a simple Node.js application designed to organize files within a directory by automatically sorting them into separate folders based on their file extensions.
+
+The application scans the specified directory, identifies the file types, creates corresponding folders (if they don't already exist), and moves each file into its respective folder.
+
+### Example
+
+**Before organizing:**
+
+
+test_folder/
+├── name.jpg
+├── name.png
+├── img.png
+├── marry.zip
+├── rohan.zip
+├── cat.jpg
+├── this.pdf
+└── imran.pdf
+```
+
+**After organizing:**
+
+
+test_folder/
+├── jpg/
+│   ├── name.jpg
+│   └── cat.jpg
+├── png/
+│   ├── name.png
+│   └── img.png
+├── zip/
+│   ├── marry.zip
+│   └── rohan.zip
+└── pdf/
+    ├── this.pdf
+    └── imran.pdf
+
+
+### Key Features
+
+- Automatically identifies files based on their extensions.
+- Creates separate folders for different file types.
+- Moves files into their respective folders.
+- Keeps directories clean and organized.
+- Supports configurable file categories and extensions.
