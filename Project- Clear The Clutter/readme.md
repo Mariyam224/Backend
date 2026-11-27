@@ -45,3 +45,8 @@ test_folder/
 - Moves files into their respective folders.
 - Keeps directories clean and organized.
 - Supports configurable file categories and extensions.
+
+### Commands Used-:
+
+1) npm init 
+2) npm install -g nodemon
