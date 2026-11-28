@@ -46,6 +46,24 @@ test_folder/
 - Keeps directories clean and organized.
 - Supports configurable file categories and extensions.
 
+### Key Takeaways-:
+
+// Synchronous vs Asynchronous File System Operations
+
+// 1. fs.readdirSync()
+// - Executes synchronously.
+// - Blocks execution until the operation completes.
+// - Returns the result directly.
+// - Does not require await.
+
+// 2. fs.promises.readdir()
+// - Executes asynchronously.
+// - Returns a Promise.
+// - Use await inside an async function to get the result.
+// - Allows Node.js to handle other work while waiting.
+
+
+
 ### Commands Used-:
 
 1) npm init 

@@ -1,0 +1,8 @@
+
+{
+    "Images": [".jpg", ".png", ".gif", ".webp", ".svg", ".tiff"],
+    "Videos" : [".mp4", ".avi",".mov", ".mkv", ".webm"],
+    "Music": [".mp3", ".m4a", ".wav", ".ogg"],
+    "Documents": [".pdf", ".doc", ".txt", ".rtf"],
+    "Archives": [".zip"]
+}
